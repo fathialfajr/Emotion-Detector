@@ -1,10 +1,12 @@
-# Emotion Detector
+# Final Project
+
+## Emotion Detector
 
 An AI-based web application for detecting emotions in text using the Watson NLP library.
 
 ## Project Overview
 
-This project uses IBM Watson NLP to analyze text and detect the following emotions:
+This Final Project uses IBM Watson NLP to analyze text and detect the following emotions:
 - **Anger**
 - **Disgust**
 - **Fear**
@@ -16,7 +18,7 @@ The application also identifies the **dominant emotion** in the provided text.
 ## Project Structure
 
 ```
-EmotionDetector/
+oaqjp-final-project-emb-ai/
 ├── EmotionDetection/
 │   ├── __init__.py
 │   └── emotion_detection.py
@@ -54,7 +56,7 @@ python server.py
 
 ### Run unit tests
 ```bash
-python -m pytest test_emotion_detection.py -v
+python -m unittest test_emotion_detection.py -v
 ```
 
 ### Run static code analysis
